@@ -1,0 +1,13 @@
+[
+    {"name": "Nithun", "age": 26, "gender": "M", "birth_preference": "U"}, 
+    {"name": "Kavya", "age": 26, "gender": "F", "birth_preference": "M"}, 
+    {"name": "Kumaresan", "age": 76, "gender": "M", "birth_preference": "L"},
+    {"name": "Monish", "age": 26, "gender": "M", "birth_preference": "U"}, 
+    {"name": "Swetha", "age": 23, "gender": "F", "birth_preference": "M"}, 
+    {"name": "Monisha", "age": 27, "gender": "F", "birth_preference": "L"},
+    {"name": "Vinitha", "age": 26, "gender": "F", "birth_preference": "U"}, 
+    {"name": "Gayathiri", "age": 29, "gender": "F", "birth_preference": "M"}, 
+    {"name": "Kamal", "age": 45, "gender": "M", "birth_preference": "L"},
+    {"name": "Hasini", "age": 26, "gender": "F", "birth_preference": "L"},
+    {"name": "Karthi", "age": 26, "gender": "M", "birth_preference": "L"}
+]
